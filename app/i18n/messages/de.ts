@@ -37,6 +37,28 @@ const de = {
       'Ich freue mich auf Werkstudentenstellen in Deutschland, um Erfahrung zu sammeln und an coolen Projekten mitzuwirken. Hast du etwas für mich? Schreib mir gern hier:',
     downloadResume: 'Lebenslauf herunterladen →',
   },
+  writing: {
+  title: "Mein Entwickler-Portfolio mit Next.js: Architektur, Herausforderungen und Deployment",
+  p1: "Als Web- & Data-Science-Student wollte ich ein Portfolio bauen, das mehr ist als nur eine statische Projektliste. Mein Ziel war eine produktionsreife Anwendung, die moderne Frontend-Architektur, Performance-Überlegungen und Deployment-Workflows widerspiegelt.",
+  p2: "Statt es als einfache persönliche Website zu behandeln, habe ich es wie ein Engineering-Projekt aufgebaut. Dieser Artikel beschreibt Entscheidungen, Architektur und Herausforderungen beim Build und Deployment meines Portfolios mit Next.js.",
+  h_stack: "Technologie-Stack und Gründe",
+  p3: "Das Portfolio wurde mit Next.js, React, modernem Utility-First-CSS und Vercel-Deployment umgesetzt.",
+  p4: "Ich habe Next.js wegen File-Based Routing, integrierter Optimierungen und einer sehr sauberen Deployment-Experience gewählt.",
+  h_arch: "Anwendungsarchitektur",
+  p5: "Ich habe die App modular mit wiederverwendbaren Komponenten wie Navbar, Hero, Projects, Writing und Contact strukturiert.",
+  p6: "Eine klare Ordnerstruktur macht das Projekt skalierbar, wartbar und leichter zu debuggen.",
+  h_perf: "Performance-Überlegungen",
+  p7: "Ich habe unnötige Abhängigkeiten reduziert und von automatischem Code-Splitting für bessere Performance profitiert.",
+  h_challenges: "Herausforderungen während der Entwicklung",
+  p8: "Während der Entwicklung bin ich auf einen Lock-File-Fehler gestoßen, der den Dev-Server blockiert hat.",
+  p9: "Das hat ein wichtiges Learning verstärkt: Debugging ist nicht getrennt von Development — es ist Development.",
+  h_deploy: "Deployment-Workflow",
+  p10: "Das Projekt ist über Vercel mit Git-Integration deployt; jeder Push triggert einen automatischen Build und Deployment.",
+  p11: "Das Live-Deployment hat meinen Fokus stärker Richtung produktionsreife Systeme verschoben.",
+  h_takeaways: "Key Takeaways",
+  p12: "Das Projekt hat mein Verständnis für React-Architektur, Framework-Optimierungen und Deployment-Workflows deutlich verbessert.",
+  p13: "Das Portfolio wird weiter wachsen — mit mehr Technical Writing, tieferen Optimierungen und neuen Features."
+},
   contact: {
     title: 'Kontakt',
     subtitle:

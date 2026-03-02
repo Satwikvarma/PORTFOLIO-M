@@ -37,6 +37,61 @@ const en = {
       "I’m pumped for Werkstudent roles in Germany to gain experience and contribute to cool projects. Got something for me? feel free to reach out to me here:",
     downloadResume: 'Download resume →',
   },
+  writing: {
+  title:
+    "Engineering My Developer Portfolio with Next.js: Architecture, Challenges, and Deployment",
+
+  p1:
+    "As a Web & Data Science student, I wanted a portfolio that was more than a static showcase of projects. My goal was to build a production-ready application that reflects modern frontend architecture, performance considerations, and deployment workflows.",
+
+  p2:
+    "Instead of treating it as a simple personal website, I approached it as an engineering project. This article breaks down the technical decisions, architecture, and challenges behind building and deploying my portfolio using Next.js.",
+
+  h_stack: "Technology Stack and Rationale",
+
+  p3:
+    "The portfolio was built using Next.js, React, modern utility-first CSS styling, and deployed via Vercel.",
+
+  p4:
+    "I chose Next.js for its file-based routing, built-in optimizations, and seamless production deployment experience.",
+
+  h_arch: "Application Architecture",
+
+  p5:
+    "I structured the application using modular, reusable components such as Navbar, Hero, Projects, Writing, and Contact sections.",
+
+  p6:
+    "Maintaining a predictable folder structure helped keep the project scalable and easy to debug.",
+
+  h_perf: "Performance Considerations",
+
+  p7:
+    "I minimized unnecessary dependencies and relied on automatic code splitting for optimized performance.",
+
+  h_challenges: "Development Challenges",
+
+  p8:
+    "During development, I encountered a lock file error that prevented the dev server from starting.",
+
+  p9:
+    "This reinforced an important lesson: debugging is not separate from development — it is development.",
+
+  h_deploy: "Deployment Workflow",
+
+  p10:
+    "The project was deployed using Vercel with Git integration and automated builds.",
+
+  p11:
+    "Shipping the project publicly changed my mindset toward building production-ready systems.",
+
+  h_takeaways: "Key Takeaways",
+
+  p12:
+    "This project strengthened my understanding of React architecture, framework-level optimization, and deployment workflows.",
+
+  p13:
+    "As I continue growing as a developer, this portfolio will evolve with deeper technical writing and more advanced frontend optimizations."
+},
   contact: {
     title: 'Contact',
     subtitle:
